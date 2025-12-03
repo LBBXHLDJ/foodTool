@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Uniapp 项目预览</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #f0f0f0;
+      margin: 0;
+      padding: 20px;
+    }
+    .container {
+      max-width: 800px;
+      margin: 0 auto;
+      background-color: white;
+      padding: 20px;
+      border-radius: 8px;
+      box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+    }
+    h1 {
+      color: #333;
+      text-align: center;
+    }
+    h2 {
+      color: #555;
+      border-bottom: 1px solid #ddd;
+      padding-bottom: 10px;
+    }
+    .file-list {
+      margin-left: 20px;
+    }
+    .file-item {
+      margin: 5px 0;
+      color: #666;
+    }
+    .success {
+      color: green;
+    }
+    .warning {
+      color: orange;
+    }
+    .error {
+      color: red;
+    }
+    .info {
+      background-color: #f0f8ff;
+      padding: 15px;
+      border-left: 5px solid #007bff;
+      margin: 15px 0;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>Uniapp 项目预览</h1>
+    
+    <div class="info">
+      <h3>项目转换完成！</h3>
+      <p>您的微信小程序已成功转换为 Uniapp 技术栈。由于当前 Node.js 版本(16.20.2)较低，无法直接构建项目，但您可以查看以下项目结构：</p>
+    </div>
+    
+    <h2>项目结构</h2>
+    <div class="file-list">
+      <div class="file-item"><strong>uniapp-foodtool/</strong></div>
+      <div class="file-list">
+        <div class="file-item">├── <strong>src/</strong> (源代码目录)</div>
+        <div class="file-list">
+          <div class="file-item">│   ├── <strong>App.vue</strong> (应用入口组件)</div>
+          <div class="file-item">│   ├── <strong>main.js</strong> (应用入口文件)</div>
+          <div class="file-item">│   ├── <strong>pages.json</strong> (页面配置)</div>
+          <div class="file-item">│   ├── <strong>pages/</strong> (页面目录)</div>
+          <div class="file-list">
+            <div class="file-item">│   │   ├── map/ (地图页面)</div>
+            <div class="file-item">│   │   └── profile/ (个人中心页面)</div>
+          </div>
+          <div class="file-item">│   └── <strong>static/</strong> (静态资源)</div>
+        </div>
+        <div class="file-item">├── <strong>cloudfunctions/</strong> (云函数目录)</div>
+        <div class="file-item">├── <strong>package.json</strong> (项目配置)</div>
+        <div class="file-item">├── <strong>vite.config.js</strong> (Vite 配置)</div>
+        <div class="file-item">└── <strong>index.html</strong> (HTML 入口)</div>
+      </div>
+    </div>
+    
+    <h2>转换内容</h2>
+    <ul>
+      <li class="success">✓ 微信小程序原生语法 → Vue 3 + Uniapp 语法</li>
+      <li class="success">✓ App.js/App.json/App.wxss → App.vue + pages.json</li>
+      <li class="success">✓ 页面组件化重构 (map.vue, profile.vue)</li>
+      <li class="success">✓ 云函数保留 (login, quickstartFunctions)</li>
+      <li class="success">✓ 静态资源复制完成</li>
+      <li class="success">✓ TabBar 配置迁移完成</li>
+    </ul>
+    
+    <h2>运行建议</h2>
+    <div class="info">
+      <h3>推荐使用 HBuilderX 运行项目：</h3>
+      <ol>
+        <li>下载并安装 <a href="https://www.dcloud.io/hbuilderx.html" target="_blank">HBuilderX</a></li>
+        <li>打开 HBuilderX，点击「文件」→「导入」→「从本地目录导入」</li>
+        <li>选择 <strong>d:/foodtool/uniapp-foodtool</strong> 目录</li>
+        <li>在左侧项目列表中，右键点击项目</li>
+        <li>选择「运行」→「运行到小程序模拟器」→「微信开发者工具」</li>
+      </ol>
+      <p class="warning">注意：确保已安装微信开发者工具，并在 HBuilderX 中配置了微信开发者工具的路径。</p>
+    </div>
+    
+    <h2>技术栈对比</h2>
+    <table border="1" cellpadding="10" style="border-collapse: collapse; width: 100%; margin: 20px 0;">
+      <tr>
+        <th>功能</th>
+        <th>原微信小程序</th>
+        <th>Uniapp 项目</th>
+      </tr>
+      <tr>
+        <td>开发语言</td>
+        <td>WXML + WXSS + JavaScript</td>
+        <td>Vue 3 + SCSS + JavaScript</td>
+      </tr>
+      <tr>
+        <td>页面结构</td>
+        <td>pages/*.wxml/.wxss/.js</td>
+        <td>pages/*.vue (单文件组件)</td>
+      </tr>
+      <tr>
+        <td>API 调用</td>
+        <td>wx.xxx()</td>
+        <td>uni.xxx() (跨平台兼容)</td>
+      </tr>
+      <tr>
+        <td>云开发</td>
+        <td>wx.cloud.xxx()</td>
+        <td>uni.cloud.xxx() (兼容)</td>
+      </tr>
+      <tr>
+        <td>组件化</td>
+        <td>自定义组件</td>
+        <td>Vue 组件</td>
+      </tr>
+    </table>
+    
+    <div class="info">
+      <h3>后续建议：</h3>
+      <ul>
+        <li>升级 Node.js 到 18+ 版本，以便使用 Vite 构建项目</li>
+        <li>在 HBuilderX 中运行项目，查看实际效果</li>
+        <li>根据需要修改 pages.json 中的配置</li>
+        <li>调整组件样式以适配不同平台</li>
+      </ul>
+    </div>
+  </div>
+</body>
+</html>

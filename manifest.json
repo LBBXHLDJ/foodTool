@@ -1,0 +1,142 @@
+{
+  "name": "foodtool",
+  "appid": "wx6658b95b7b701f8c",
+  "description": "",
+  "versionName": "1.0.0",
+  "versionCode": 1,
+  "transformPx": true,
+  "app-plus": {
+    "usingComponents": true,
+    "compatible": {
+      "ignoreVersion": true
+    },
+    "splashscreen": {
+      "alwaysShowBeforeRender": true,
+      "waiting": true,
+      "autoclose": true,
+      "delay": 0
+    },
+    "modules": {},
+    "distribute": {
+      "android": {
+        "permissions": [
+          "<uses-permission android:name=\"android.permission.CHANGE_NETWORK_STATE\"/>",
+          "<uses-permission android:name=\"android.permission.MOUNT_UNMOUNT_FILESYSTEMS\"/>",
+          "<uses-permission android:name=\"android.permission.VIBRATE\"/>",
+          "<uses-permission android:name=\"android.permission.READ_LOGS\"/>",
+          "<uses-permission android:name=\"android.permission.ACCESS_WIFI_STATE\"/>",
+          "<uses-permission android:name=\"android.permission.WRITE_SETTINGS\"/>",
+          "<uses-permission android:name=\"android.permission.ACCESS_NETWORK_STATE\"/>",
+          "<uses-permission android:name=\"android.permission.CAMERA\"/>",
+          "<uses-permission android:name=\"android.permission.RECORD_AUDIO\"/>",
+          "<uses-permission android:name=\"android.permission.READ_EXTERNAL_STORAGE\"/>",
+          "<uses-permission android:name=\"android.permission.WRITE_EXTERNAL_STORAGE\"/>",
+          "<uses-permission android:name=\"android.permission.READ_PHONE_STATE\"/>"
+        ]
+      },
+      "ios": {
+        "privacyDescription": {
+          "NSCameraUsageDescription": "需要访问您的相机",
+          "NSMicrophoneUsageDescription": "需要访问您的麦克风",
+          "NSPhotoLibraryUsageDescription": "需要访问您的相册"
+        }
+      },
+      "sdkConfigs": {}
+    }
+  },
+  "quickapp": {
+    "packageName": "",
+    "iconPath": "",
+    "minPlatformVersion": "1070",
+    "features": [],
+    "distribute": {
+      "appid": "",
+      "description": "",
+      "icon": "",
+      "label": "",
+      "versionName": "1.0.0",
+      "versionCode": "1",
+      "logLevel": "debug"
+    }
+  },
+  "mp-weixin": {
+    "appid": "wx6658b95b7b701f8c",
+    "cloudfunctionRoot": "cloudfunctions/",
+    "setting": {
+      "urlCheck": false,
+      "es6": true,
+      "enhance": true,
+      "postcss": true,
+      "preloadBackgroundData": false,
+      "minified": true,
+      "newFeature": true,
+      "coverView": true,
+      "nodeModules": false,
+      "autoAudits": false,
+      "showShadowRootInWxmlPanel": true,
+      "scopeDataCheck": false,
+      "uglifyFileName": false,
+      "checkInvalidKey": true,
+      "checkSiteMap": true,
+      "uploadWithSourceMap": true,
+      "compileHotReLoad": false,
+      "lazyloadPlaceholderEnable": false,
+      "useMultiFrameRuntime": true,
+      "useApiHook": true,
+      "useApiHostProcess": true,
+      "showES6CompileOption": false,
+      "babelSetting": {
+        "ignore": [],
+        "disablePlugins": [],
+        "outputPath": ""
+      },
+      "enableEngineNative": false,
+      "useIsolateContext": true,
+      "userConfirmedBundleSwitch": false,
+      "packNpmManually": false,
+      "packNpmRelationList": [],
+      "minifyWXSS": true,
+      "disableUseStrict": false,
+      "minifyWXML": true,
+      "optimizeMainPackage": false,
+      "useMultiFrameRuntimeInternal": false,
+      "showErrorLocation": true,
+      "useCompilerPlugins": false,
+      "cloudfunctionRoot": "cloudfunctions/"
+    },
+    "usingComponents": true,
+    "permission": {
+      "scope.userLocation": {
+        "desc": "你的位置信息将用于展示附近的美食记录"
+      }
+    },
+    "requiredPrivateInfos": [
+      "getLocation"
+    ]
+  },
+  "mp-alipay": {
+    "usingComponents": true
+  },
+  "mp-baidu": {
+    "usingComponents": true
+  },
+  "mp-toutiao": {
+    "usingComponents": true
+  },
+  "mp-lark": {
+    "usingComponents": true
+  },
+  "mp-qq": {
+    "usingComponents": true
+  },
+  "mp-kuaishou": {
+    "usingComponents": true
+  },
+  "mp-jd": {
+    "usingComponents": true
+  },
+  "uniStatistics": {
+    "enable": false
+  },
+  "vueVersion": "2"
+}

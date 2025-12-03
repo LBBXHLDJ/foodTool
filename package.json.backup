@@ -1,0 +1,15 @@
+{
+  "name": "uniapp-foodtool",
+  "version": "1.0.0",
+  "scripts": {
+    "dev:mp-weixin": "vite build --mode development --watch --minify false",
+    "build:mp-weixin": "vite build --mode production"
+  },
+  "dependencies": {
+    "vue": "^3.2.37"
+  },
+  "devDependencies": {
+    "@dcloudio/vite-plugin-uni": "^2.0.0",
+    "vite": "^4.0.0"
+  }
+}
